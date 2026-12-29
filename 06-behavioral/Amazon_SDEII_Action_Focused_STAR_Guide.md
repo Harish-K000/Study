@@ -1,3 +1,5 @@
+> **Legacy rehearsal reference (2026-12-29):** Numbering, usage flags and primary-script recommendation below are historical. Use [V2 knowledge graph](knowledge/README.md) for active selection, gaps and readiness. Do not treat practice scenarios as employment evidence.
+
 **FINAL INTERVIEW EDITION**
 # 19 Stories — Action-Focused STAR Interview Guide
 

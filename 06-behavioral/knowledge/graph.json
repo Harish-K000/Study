@@ -1,0 +1,409 @@
+{
+  "version": 2,
+  "date": "2026-12-29",
+  "scope": "behavioral only",
+  "rules": {
+    "minimum": 80,
+    "scoreRequiresEvidence": true,
+    "noInventedHistory": true,
+    "oneIncidentOnePrimaryLP": true,
+    "priorInterviewUsageNotAutomaticExclusionForNewHiringLoop": true
+  },
+  "nodes": [
+    {
+      "id": "S1",
+      "lp": "Highest Standards",
+      "title": "Engineering Agent",
+      "status": "documented",
+      "gaps": [
+        "adoption",
+        "exact work context",
+        "organizational impact"
+      ],
+      "evidence": "63 tests; 9 scenarios; 9 advisory matches; 2 critical-rated; BLOCKED; separate reviewer 0/3",
+      "source": "Final_Story_Amazon_Leadership.md",
+      "usage": "used",
+      "readiness": "not independently certified"
+    },
+    {
+      "id": "S2",
+      "lp": "Customer Obsession",
+      "title": "QA order-input validation",
+      "status": "locked core; wording revision",
+      "gaps": [
+        "exact input",
+        "root cause",
+        "code change",
+        "retest details"
+      ],
+      "evidence": "QA comparison, backend correction, checks run, feature branch",
+      "source": "modules/01_Customer_Obsession_Complete_Study_Module.md",
+      "usage": "not confirmed used",
+      "readiness": "not independently certified"
+    },
+    {
+      "id": "S3",
+      "lp": "Ownership",
+      "title": "Specification-first MCP delivery",
+      "status": "locked core",
+      "gaps": [
+        "specific spec",
+        "generated mismatch",
+        "approved change",
+        "knowledge graph implementation"
+      ],
+      "evidence": "inventory availability and order status delivered with handover",
+      "source": "AMAZON_SDE2_CHAT_HANDOFF.md",
+      "usage": "product discussed; full story usage uncertain",
+      "readiness": "not independently certified"
+    },
+    {
+      "id": "S4",
+      "lp": "Deliver Results",
+      "title": "Verizon holiday promotion",
+      "status": "working",
+      "gaps": [
+        "exact upstream contract",
+        "deadline",
+        "release evidence"
+      ],
+      "evidence": "planned release; exact field unknown",
+      "source": "16_STORY_MASTER_BANK.md",
+      "usage": "possibly used",
+      "readiness": "not independently certified"
+    },
+    {
+      "id": "S5",
+      "lp": "Think Big",
+      "title": "CRM Core JAR",
+      "status": "working",
+      "gaps": [
+        "actual shared behavior",
+        "design proposal",
+        "compatibility",
+        "metric method"
+      ],
+      "evidence": "33% broader coupling metric",
+      "source": "16_STORY_MASTER_BANK.md",
+      "usage": "used",
+      "readiness": "not independently certified"
+    },
+    {
+      "id": "S6",
+      "lp": "Dive Deep",
+      "title": "CRM API performance",
+      "status": "reopen; below readiness gate",
+      "gaps": [
+        "exact bottleneck",
+        "query",
+        "index",
+        "stakeholders",
+        "regression and metric method"
+      ],
+      "evidence": "41% broader average latency improvement",
+      "source": "stories/06_Dive_Deep_CRM_API_Performance.md",
+      "usage": "used",
+      "readiness": "not independently certified"
+    },
+    {
+      "id": "S7",
+      "lp": "Earn Trust",
+      "title": "AI handover dashboard",
+      "status": "rehearsal core",
+      "gaps": [
+        "data source",
+        "adoption",
+        "measurement window"
+      ],
+      "evidence": "45% broader troubleshooting metric",
+      "source": "stories/07_Earn_Trust_AI_Operations_Transparency.md",
+      "usage": "possibly used",
+      "readiness": "not independently certified"
+    },
+    {
+      "id": "S8",
+      "lp": "Bias for Action",
+      "title": "Distributed cart investigation",
+      "status": "rehearsal core",
+      "gaps": [
+        "exact payload and resolution; teammate outcome"
+      ],
+      "evidence": "ELK, correlation IDs, contract comparison, reproduction",
+      "source": "stories/08_Bias_for_Action_Distributed_Cart_Failure.md",
+      "usage": "used",
+      "readiness": "not independently certified"
+    },
+    {
+      "id": "S9",
+      "lp": "Invent and Simplify",
+      "title": "Structured AI request contract",
+      "status": "candidate",
+      "gaps": [
+        "actual before/after simplification",
+        "distinct incident"
+      ],
+      "evidence": "42% broader invalid/duplicate requests; not isolated",
+      "source": "stories/09_Invent_and_Simplify_Structured_AI_Request_Contract_Candidate.md",
+      "usage": "not confirmed used",
+      "readiness": "not independently certified"
+    },
+    {
+      "id": "S10",
+      "lp": "Learn and Be Curious",
+      "title": "Integration testing",
+      "status": "candidate",
+      "gaps": [
+        "actual learning trigger",
+        "test implementation and results"
+      ],
+      "evidence": "JUnit/Testcontainers/WireMock/Docker/EKS work",
+      "source": "16_STORY_MASTER_BANK.md",
+      "usage": "used",
+      "readiness": "not independently certified"
+    },
+    {
+      "id": "S11",
+      "lp": "Are Right, A Lot",
+      "title": "CRM deduplication",
+      "status": "candidate",
+      "gaps": [
+        "actual ambiguous case",
+        "rule",
+        "verification"
+      ],
+      "evidence": "36% broader duplicate reduction",
+      "source": "16_STORY_MASTER_BANK.md",
+      "usage": "not confirmed used",
+      "readiness": "not independently certified"
+    },
+    {
+      "id": "S12",
+      "lp": "Success and Scale Bring Broad Responsibility",
+      "title": "AI commerce security",
+      "status": "candidate",
+      "gaps": [
+        "specific implemented boundary and negative tests"
+      ],
+      "evidence": "OAuth2/JWT/RBAC/scoped permissions",
+      "source": "16_STORY_MASTER_BANK.md",
+      "usage": "security discussed",
+      "readiness": "not independently certified"
+    },
+    {
+      "id": "S13",
+      "lp": "Dive Deep alternative",
+      "title": "Distinct regression/debugging incident",
+      "status": "unresolved",
+      "gaps": [
+        "real incident",
+        "root cause",
+        "personal change"
+      ],
+      "evidence": "37% broader defect detection only",
+      "source": "16_STORY_MASTER_BANK.md",
+      "usage": "unknown",
+      "readiness": "not independently certified"
+    },
+    {
+      "id": "S14",
+      "lp": "Highest Standards alternative",
+      "title": "CRM validation quality",
+      "status": "candidate",
+      "gaps": [
+        "concrete defect",
+        "implementation and regression evidence"
+      ],
+      "evidence": "29% broader validation defect reduction",
+      "source": "16_STORY_MASTER_BANK.md",
+      "usage": "unknown",
+      "readiness": "not independently certified"
+    },
+    {
+      "id": "S15",
+      "lp": "Ownership alternative",
+      "title": "Kafka synchronization",
+      "status": "candidate",
+      "gaps": [
+        "exact producer/consumer ownership",
+        "event and verification"
+      ],
+      "evidence": "Kafka/Redis/PostgreSQL work",
+      "source": "16_STORY_MASTER_BANK.md",
+      "usage": "unknown",
+      "readiness": "not independently certified"
+    },
+    {
+      "id": "S16",
+      "lp": "Have Backbone; Disagree and Commit",
+      "title": "Technical disagreement",
+      "status": "unresolved",
+      "gaps": [
+        "real competing positions",
+        "personal action",
+        "commitment"
+      ],
+      "evidence": "none established",
+      "source": "16_STORY_MASTER_BANK.md",
+      "usage": "unknown",
+      "readiness": "not independently certified"
+    }
+  ],
+  "extraGaps": [
+    {
+      "id": "G_FAILURE",
+      "description": "New genuine personal mistake; prior Akash failure unidentified; do not count Engineering Agent diagnostic twice"
+    },
+    {
+      "id": "G_EMPLOYER",
+      "description": "Distinct real colleague growth/empowerment incident"
+    },
+    {
+      "id": "G_MENTOR",
+      "description": "Distinct verified mentoring incident"
+    },
+    {
+      "id": "G_FRUGALITY",
+      "description": "Distinct verified resource/cost decision"
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q1",
+      "story": "S6",
+      "text": "Complex problem; who did you talk with and where did you dig?",
+      "requires": [
+        "trigger",
+        "stakeholders",
+        "investigation"
+      ]
+    },
+    {
+      "id": "Q2",
+      "story": "S6",
+      "text": "Exact bottleneck and SQL problem?",
+      "requires": [
+        "root_cause",
+        "query",
+        "evidence"
+      ]
+    },
+    {
+      "id": "Q3",
+      "story": "S6",
+      "text": "Where was indexing and why initially designed that way?",
+      "requires": [
+        "implementation",
+        "design_history"
+      ]
+    },
+    {
+      "id": "Q4",
+      "story": "S6",
+      "text": "How solved and validated no breakage?",
+      "requires": [
+        "change",
+        "regression",
+        "metric"
+      ]
+    },
+    {
+      "id": "Q5",
+      "story": "S5",
+      "text": "Unreasonable technical ask and hindsight?",
+      "requires": [
+        "constraints",
+        "proposal",
+        "alternatives",
+        "hindsight"
+      ]
+    },
+    {
+      "id": "Q6",
+      "story": "S8",
+      "text": "Help struggling colleague; what was missing if they knew tools?",
+      "requires": [
+        "person",
+        "method",
+        "outcome"
+      ]
+    },
+    {
+      "id": "Q7",
+      "story": "S10",
+      "text": "Improve effectiveness; learn and identify tools?",
+      "requires": [
+        "learning_trigger",
+        "evaluation",
+        "application",
+        "result"
+      ]
+    },
+    {
+      "id": "Q8",
+      "story": "S3",
+      "text": "Proud of work; what shipped?",
+      "requires": [
+        "ownership",
+        "design",
+        "delivery"
+      ]
+    },
+    {
+      "id": "Q9",
+      "story": "S1",
+      "text": "AI reviewer missed what? human approval? adoption?",
+      "requires": [
+        "evaluation",
+        "limitations",
+        "security",
+        "adoption"
+      ]
+    },
+    {
+      "id": "Q10",
+      "story": "S12",
+      "text": "Customer-facing AI and security?",
+      "requires": [
+        "trust_boundary",
+        "personal_implementation"
+      ]
+    }
+  ],
+  "rubric": {
+    "authenticity": 10,
+    "ownership": 15,
+    "technical_depth": 20,
+    "judgment": 15,
+    "collaboration": 10,
+    "verification": 10,
+    "impact": 10,
+    "followups": 10
+  },
+  "hardGates": [
+    "No historical assertion without evidence",
+    "Question fit",
+    "Personal change identifiable",
+    "Verification and impact defensible",
+    "Independent follow-up assessment"
+  ],
+  "priority": [
+    "S6",
+    "S5",
+    "S3",
+    "S8",
+    "S10",
+    "S1",
+    "S2",
+    "S7",
+    "S4",
+    "S11",
+    "S9",
+    "S12",
+    "S15",
+    "S14",
+    "S13",
+    "S16",
+    "G_FAILURE",
+    "G_EMPLOYER"
+  ]
+}

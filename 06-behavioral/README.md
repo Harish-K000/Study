@@ -1,5 +1,7 @@
 # Behavioral Interview Preparation
 
+> **Active preparation V2 (2026-12-29):** Start with the [behavioral knowledge graph](knowledge/README.md), [machine-readable gap ledger](knowledge/graph.json) and [S06 post-interview repair](knowledge/reviews/S06.md). The older checkpoint and rehearsal statuses below are historical, not readiness certifications. The locked evidence rules still apply. This new workflow supersedes the old navigation for behavioral preparation only.
+
 [Master index](../README.md) · [Enterprise Java playbook](../FINAL-INTERVIEW-HANDBOOK.md) · [Answer book](../FINAL-INTERVIEW-ANSWER-BOOK.md) · Previous: [System design](../05-system-design/README.md) · Next: [Resume script](../07-resume/RESUME-SCRIPT.md)
 
 ## Amazon SDE II — start here
